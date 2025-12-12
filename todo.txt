@@ -2,3 +2,4 @@ My TODO List:
 - Study Git
 - Complete mini project
 - Learn branching
+-Install VS Code
