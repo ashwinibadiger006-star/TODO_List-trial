@@ -1,3 +1,4 @@
 My TODO List:
 - Study Git
 - Complete mini project
+- Learn branching
